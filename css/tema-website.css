@@ -1,0 +1,204 @@
+/* ============================================================================
+   TEMA WEBSITE SUMBER REJEKI ENERGY (sumberrejekienergy.com)
+   Menyamakan tampilan kalkulator dengan website: satu warna aksen hijau, abu netral,
+   judul Rubik, teks Roboto, sudut 5-10px, bayangan lembut.
+
+   File ini hanya mengatur tampilan dan harus dimuat PALING AKHIR (setelah vendor.css & style.css).
+   Untuk kembali ke tampilan lama, hapus baris <link> file ini di index.html.
+   ============================================================================ */
+
+:root{
+  /* Diambil dari themes/energy/assets/css/style.css milik website */
+  --web-green:#4aab3d;
+  --web-green-dark:#3c9830;
+  --web-green-soft:#e4f2e2;
+  --web-ink:#1b1a1a;
+  --web-heading:#282828;
+  --web-text:#616161;
+  --web-line:#eaeaea;
+  --web-line-input:#dbdbdb;
+  --web-gray:#f9f9f9;
+  --web-gray-2:#f4f4f4;
+  /* Turunan: hijau lebih tua untuk teks kecil (kontras cukup) & hijau sangat muda untuk latar terpilih */
+  --web-green-text:#2f7d25;
+  --web-green-wash:#f4faf3;
+  --web-green-line:#c5e3c0;
+
+  --web-radius:8px;
+  --web-radius-btn:6px;
+  --web-radius-input:5px;
+  --web-shadow:0 5px 23px rgba(40,40,40,.08);
+  --web-font-heading:'Rubik',ui-sans-serif,system-ui,sans-serif;
+  --web-font-body:'Roboto',ui-sans-serif,system-ui,sans-serif;
+}
+
+/* ===== Dasar ===== */
+body,body.font-sans{font-family:var(--web-font-body);color:var(--web-text)}
+body.bg-brand-bg{background-color:#fff}
+input:focus,select:focus,button:focus-visible{box-shadow:0 0 0 3px rgba(74,171,61,.2)}
+
+/* ===== Warna kelas utilitas (vendor.css) ===== */
+.text-brand-ink{color:var(--web-heading)}
+.text-brand-muted{color:var(--web-text)}
+.text-brand-teal,.text-brand-greenDark{color:var(--web-green-text)}
+.text-brand-muted\/50{color:rgba(97,97,97,.75)}
+.text-ongrid-dark,.text-offgrid-dark,.text-hybrid-dark{color:var(--web-green-text)}
+.text-day-dark,.text-night-dark{color:var(--web-text)}
+.placeholder\:text-brand-muted\/70::placeholder,input::placeholder{color:#8a8a8a}
+
+.border-brand-border,.border-brand-border\/70{border-color:var(--web-line)}
+.border-brand-green,.border-ongrid,.border-offgrid,.border-hybrid{border-color:var(--web-green)}
+.border-day\/30,.border-night\/30{border-color:var(--web-line)}
+.hover\:border-brand-ink\/20:hover{border-color:var(--web-green-line)}
+
+.bg-brand-green,.bg-ongrid,.bg-offgrid,.bg-hybrid{background-color:var(--web-green)}
+.hover\:bg-brand-greenDark:hover,.hover\:bg-ongrid-dark:hover,.hover\:bg-offgrid-dark:hover,.hover\:bg-hybrid-dark:hover{background-color:var(--web-green-dark)}
+.bg-ongrid-soft,.bg-offgrid-soft,.bg-hybrid-soft{background-color:var(--web-green-wash)}
+.bg-day-soft,.bg-night-soft{background-color:#fff}
+.bg-brand-ink{background-color:var(--web-ink)}
+.hover\:bg-slate-800:hover{background-color:#3a3939}
+.hover\:bg-emerald-50:hover{background-color:var(--web-green-wash)}
+.hover\:bg-slate-50:hover{background-color:var(--web-gray)}
+.bg-brand-bg\/50{background-color:var(--web-gray)}
+
+/* ===== Sudut & bayangan ===== */
+.rounded-2xl{border-radius:var(--web-radius)}
+.rounded-xl{border-radius:var(--web-radius-btn)}
+.rounded-lg{border-radius:var(--web-radius-input)}
+.shadow-card{box-shadow:var(--web-shadow)}
+button.shadow-card,button.shadow-sm{box-shadow:none}
+
+/* ===== Header ===== */
+.sunburst-wash{background:#fff}
+header h1.font-extrabold{font-family:var(--web-font-heading);font-size:22px;font-weight:500;color:var(--web-heading)}
+header p.uppercase{font-size:13px;letter-spacing:0;text-transform:none}
+#app-version-badge{border-radius:4px;border-color:transparent;background:var(--web-gray-2);font-weight:500}
+
+/* ===== Judul bagian ===== */
+main h2.uppercase,main h3.uppercase{font-family:var(--web-font-heading);font-size:18px;line-height:1.4;font-weight:500;letter-spacing:0;text-transform:none;color:var(--web-heading)}
+#device-count{border-radius:4px;background:var(--web-gray-2);font-weight:500}
+
+/* ===== Ringkasan konsumsi daya ===== */
+#mode-perangkat .text-xl,#stat-total{font-family:var(--web-font-heading);font-weight:500}
+#mode-perangkat .text-xl.text-day-dark,#mode-perangkat .text-xl.text-night-dark{color:var(--web-heading)}
+#mode-perangkat svg.text-day-dark{color:var(--web-green)}
+#mode-perangkat svg.text-night-dark{color:var(--web-heading)}
+#mode-perangkat .text-xl .text-xs{font-family:var(--web-font-body);font-weight:500;color:var(--web-text)}
+/* Total harian: panel hijau muda seperti kotak info di halaman Kontak website */
+#ringkasan-heading~.bg-brand-ink{background-color:var(--web-green-soft);box-shadow:none;border-radius:10px}
+#ringkasan-heading~.bg-brand-ink .text-white{color:var(--web-heading)}
+#ringkasan-heading~.bg-brand-ink .text-white\/50,
+#ringkasan-heading~.bg-brand-ink .text-white\/60,
+#ringkasan-heading~.bg-brand-ink .text-white\/70{color:#4f5a4d}
+.bg-day{background-color:var(--web-green)}
+.bg-night{background-color:var(--web-heading)}
+
+/* ===== Form ===== */
+main label[for]{font-size:13px;font-weight:500;color:var(--web-heading)}
+#step-1-content input.border,#step-1-content select.border{min-height:48px;padding:0 16px;border-radius:var(--web-radius-input);border-color:var(--web-line-input);font-size:14px}
+#step-1-content input.border:focus,#step-1-content select.border:focus{border-color:var(--web-green)}
+#step-1-content select.border{padding:0 12px} /* select punya jarak bawaan 4px, jadi teksnya sejajar dengan input */
+@media(max-width:639px){.sre-form-control select{font-size:14px;padding-left:2px;padding-right:0}} /* nama golongan tarif muat utuh di HP */
+.sre-form-control{border-color:var(--web-line-input);border-radius:var(--web-radius-input)}
+.sre-form-control:focus-within{border-color:var(--web-green);box-shadow:0 0 0 3px rgba(74,171,61,.2)}
+.sre-form-control .sre-res-chip{border-radius:50%}
+.sre-form-control input,.sre-form-control select{font-weight:500;color:var(--web-heading)}
+.sre-form-control input::placeholder{color:#8a8a8a;font-weight:400}
+.sre-form-help,.bl-desc{color:var(--web-text)}
+.bl-desc{font-size:14px;line-height:1.6}
+
+/* ===== Tombol ===== */
+main button.w-full{min-height:52px;letter-spacing:.3px}
+main button.w-full.bg-white.border{border-width:2px;border-color:var(--web-line)}
+#buka-google-maps{border-radius:var(--web-radius-btn)}
+/* Panah dalam lingkaran, seperti tombol "Hubungi Kami" di website */
+#btn-next-step svg,.sre-form-submit svg{width:24px;height:24px;padding:5px;border-radius:50%;background:#fff;color:var(--web-ink);stroke-width:2.6}
+#btn-next-step:disabled{background:#ececec;color:#767676}
+#btn-next-step:disabled svg{color:#9b9b9b}
+
+/* ===== Petunjuk, reset & notifikasi ===== */
+.survey-reset-btn{background:#fff;color:var(--web-ink);border:2px solid var(--web-line);border-radius:var(--web-radius-btn);box-shadow:none;font-size:13px}
+.survey-reset-btn:hover{background:#fff;color:var(--web-green-text);border-color:var(--web-green);transform:none}
+.survey-guidance{background:var(--web-green-soft);border:0;border-radius:10px;padding:16px 18px;margin-bottom:16px}
+.survey-guidance svg{color:var(--web-green-text)}
+.survey-guidance-title{font-family:var(--web-font-heading);font-size:14px;font-weight:500;color:var(--web-heading)}
+.survey-guidance-text{font-size:13px;color:#4f5a4d}
+.app-toast{border-radius:var(--web-radius)}
+.app-toast.success,.app-toast.info{background:var(--web-ink)}
+.app-toast.success .app-toast-icon,.app-toast.info .app-toast-icon{color:var(--web-green)}
+
+/* ===== Pilihan dasar perhitungan & sistem ===== */
+.bl-modes button{border-color:var(--web-line);border-radius:var(--web-radius);color:var(--web-heading)}
+.bl-modes button:hover{border-color:var(--web-green-line)}
+.bl-modes button.on{border-color:var(--web-green);background:var(--web-green-wash)}
+.bl-mode-ico,.sre-sys-icon{border-radius:50%;background:var(--web-gray-2);color:var(--web-text)}
+.bl-modes button.on .bl-mode-ico,
+.bg-ongrid-soft>.sre-sys-icon,.bg-offgrid-soft>.sre-sys-icon,.bg-hybrid-soft>.sre-sys-icon{background:var(--web-green);color:#fff}
+.bl-mode-title,.sre-sys-btn .font-bold{font-family:var(--web-font-heading);font-size:15px;font-weight:500;color:var(--web-heading)}
+.bl-mode-sub{font-size:12px;color:var(--web-text)}
+.sre-sys-btn .opacity-80,.sre-sys-btn .mt-1:not(.text-amber-600){font-size:12px;opacity:1;color:var(--web-text)}
+.sre-sys-btn.shadow-card{box-shadow:none}
+#ongrid-ineligible-note{font-size:11.5px;color:#7a5000}
+
+/* ===== Komponen hasil: semua sistem memakai aksen hijau yang sama ===== */
+.sre-res,.sre-res.acc-ongrid,.sre-res.acc-offgrid,.sre-res.acc-hybrid{
+  --acc:var(--web-green);--acc-dark:var(--web-green-text);--acc-soft:var(--web-green-wash);--acc-line:var(--web-green-line);--acc-tag:var(--web-green-soft)}
+.sre-res-head{border-bottom-color:var(--web-line)}
+.sre-res-title{font-family:var(--web-font-heading);font-size:17px;font-weight:500;color:var(--web-heading)}
+.sre-res-title .sre-res-ico,.sre-res-title.is-green .sre-res-ico{width:20px;height:20px;color:var(--web-green)}
+.sre-res-badge,.sre-res-badge.is-purple{font-weight:500;color:var(--web-text);background:var(--web-gray-2);border-radius:4px}
+.sre-res-chip,
+.sre-res-chip.is-green,.sre-res-chip.is-amber,.sre-res-chip.is-teal,.sre-res-chip.is-blue,.sre-res-chip.is-indigo,.sre-res-chip.is-slate,
+.sre-res-eq .sre-res-chip{border-radius:50%;background:var(--web-green-soft);color:var(--web-green-dark)}
+.sre-res-chip.is-solid{background:var(--web-green);color:#fff}
+
+.sre-res-label{font-weight:500;color:var(--web-text)}
+.sre-res-fact .sre-res-label{font-size:12px;font-weight:400;color:var(--web-text)}
+.sre-res-value,.sre-res-panel-count{font-family:var(--web-font-heading);font-weight:500;color:var(--web-heading)}
+.sre-res-fact-value{font-family:var(--web-font-heading);font-weight:500;color:var(--web-heading)}
+.sre-res-value small,.sre-res-panel-count small,.sre-res-fact-value small{font-family:var(--web-font-body);font-weight:400;color:var(--web-text)}
+.sre-res-formula,.sre-res-hint,.sre-res-footnote,.sre-res-fact-sub{color:var(--web-text)}
+.sre-res-formula,.sre-res-hint{font-size:12px}
+.sre-res-eq-head .sre-res-formula{font-size:11px} /* rumus terpanjang tetap satu baris, supaya angka antarkartu sejajar */
+.sre-res-footnote,.sre-res-fact-sub{font-size:11.5px}
+
+.sre-res-fact,.sre-res-step{background:var(--web-gray);border-color:var(--web-gray-2);border-radius:var(--web-radius-btn)}
+.sre-res-fact.is-saving{background:var(--web-green-soft);border-color:var(--web-green-soft)}
+.sre-res-fact.is-saving .sre-res-chip{background:#fff;color:var(--web-green-dark)}
+.sre-res-fact.is-saving .sre-res-label,.sre-res-fact.is-saving .sre-res-fact-sub,.sre-res-fact.is-saving .sre-res-fact-value small{color:#4f5a4d}
+.sre-res-fact.is-saving .sre-res-fact-value{color:#286b1f}
+/* Peringatan (mis. "Kurang") tetap kuning supaya terlihat, tetapi lebih redup */
+.sre-res-fact.is-warn{background:#fffaf0;border-color:#f1dfb8}
+.sre-res-fact.is-warn .sre-res-chip{background:#fbeecb;color:#8a5a00}
+.sre-res-fact.is-warn .sre-res-label,.sre-res-fact.is-warn .sre-res-fact-value,.sre-res-fact.is-warn .sre-res-fact-value small{color:#7a5000}
+
+.sre-res-step.is-result{background:var(--web-green-soft);border-color:var(--web-green-soft)}
+.sre-res-step.is-result .sre-res-label{color:#4f5a4d}
+.sre-res-step.is-result .sre-res-value,.sre-res-step.is-result .sre-res-value small{color:#286b1f}
+.sre-res-step.is-result .sre-res-formula{color:#4f5a4d}
+.sre-res-arrow{color:#9b9b9b}
+
+.sre-res-panel{border-color:var(--web-line);border-radius:var(--web-radius-btn)}
+.sre-res-panel-name{font-family:var(--web-font-heading);font-size:14px;font-weight:500;color:var(--web-heading)}
+.sre-res-tag{font-size:10.5px;font-weight:500;border-radius:4px;color:#286b1f}
+.sre-res-meta{border-top:1px solid var(--web-line);font-size:12px}
+.sre-res-panel.is-smallest .sre-res-meta{border-top-color:var(--web-green-line)}
+.sre-res-meta dt{color:var(--web-text)}
+.sre-res-meta dd{font-weight:500;color:var(--web-heading)}
+
+.sre-res-eq,.sre-res-eq.is-battery,.sre-res-eq.is-inverter,.sre-res-eq.is-pv,.sre-res-eq.is-scc{--c:var(--web-heading);--c-soft:#fff;--c-line:var(--web-line);border-radius:var(--web-radius-btn)}
+.sre-res-eq .sre-res-label{font-family:var(--web-font-heading);font-size:14px}
+
+.sre-res-note{background:var(--web-gray);border-color:var(--web-line);border-radius:var(--web-radius-btn);font-size:12.5px;color:var(--web-text)}
+.sre-res-note .sre-res-ico{color:var(--web-green)}
+.sre-res-hours{background:var(--web-gray);border-color:var(--web-line);border-radius:var(--web-radius-btn)}
+.sre-res-hours label{color:var(--web-heading)}
+.sre-res-hours input{border-color:var(--web-line-input);border-radius:var(--web-radius-input)}
+
+/* ===== Kartu "Minta Versi Lengkapnya" ===== */
+.sre-minta{background:var(--web-green-soft);border:0;border-radius:10px}
+.sre-minta-judul{font-family:var(--web-font-heading);font-weight:500;color:var(--web-heading)}
+.sre-minta-teks,.sre-minta-catatan{color:#4f5a4d}
+.sre-minta-teks,.sre-minta-isi{font-size:14px}
+.sre-minta-isi{color:var(--web-heading)}
+.sre-minta button svg{width:24px;height:24px;padding:5px;border-radius:50%;background:#fff;color:var(--web-ink);stroke-width:2.6}

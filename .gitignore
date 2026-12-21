@@ -1,0 +1,17 @@
+# Arsip dan cadangan
+*.zip
+*.bak
+
+# File sistem operasi
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Pengaturan editor dan alat bantu
+.vscode/
+.idea/
+.github/modernize/
+
+# Dependensi dan log
+node_modules/
+*.log
